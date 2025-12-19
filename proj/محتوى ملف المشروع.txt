@@ -1,0 +1,12 @@
+code_wordle.c
+code_solver.c
+the_secret_words.txt
+Readme.md
+الكود كله موجود في ملف واحد wordle.c
+
+كل الدوال (اللعبة + solver + main) موجودة في نفس الملف
+
+Report  يحتوي على شرح المشروع بالتفصيل 
+ لذلك ملفات .h ليست ضرورية هنا.
+
+كل شيء يشتغل مباشرة بعد ترجمة wordle.c  فقط
